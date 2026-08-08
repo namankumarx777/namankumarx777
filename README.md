@@ -1,106 +1,70 @@
-#Naman Kumar
+<p align="center">
+  <img src="./assets/naruto.gif" width="180" alt="Naruto smiling" />
+</p>
 
-### `CS Engineer` · `Full-Stack Developer` · `Builder`
+<h1 align="center">Naman Kumar</h1>
 
-```text
-┌──────────────────────────────────────────────┐
-│  PLAYER: NAMAN                               │
-│  CLASS : SOFTWARE ENGINEER                   │
-│  XP    : ███████████████░░░                  │
-│  MODE  : BUILD → SHIP → LEARN → REPEAT      │
-└──────────────────────────────────────────────┘
-```
+<p align="center">
+  <strong>CS Engineer · Full-Stack Developer</strong>
+</p>
 
-I build things for the web, break them, fix them, and occasionally ship them.
+<p align="center">
+  TypeScript · Go · Python
+</p>
 
-**Main weapons:** `TypeScript` · `Go` · `Python`
-
----
-
-## ⚔️ Skill Tree
-
-```text
-Frontend        █████████░░  React · Angular · Vue · HTML · CSS
-Backend         ██████████░  Node.js · Python · REST · Microservices
-Databases       ████████░░░  PostgreSQL · MySQL · MongoDB · Redis
-DevOps          ████████░░░  CI/CD · AWS · Azure · GCP
-Security        ███████░░░░  Auth · Authorization · Secure APIs
-Architecture    ███████░░░░  Scalable Systems · APIs · Technical Design
-```
-
-### 🧰 Loadout
-
-| Category | Stack |
-|---|---|
-| Languages | `TypeScript` `Go` `Python` |
-| Frontend | `React` `Angular` `Vue` `JavaScript` |
-| Backend | `Node.js` `REST APIs` `Microservices` |
-| Data | `PostgreSQL` `MySQL` `MongoDB` `Redis` |
-| Cloud | `AWS` `Azure` `GCP` |
-| DevOps | `CI/CD` `Deployment` `Monitoring` |
-| Engineering | `System Design` `Security` `Code Reviews` |
+<p align="center">
+  <a href="https://github.com/">GitHub</a>
+  ·
+  <a href="https://www.linkedin.com/">LinkedIn</a>
+  ·
+  <a href="mailto:your@email.com">Email</a>
+</p>
 
 ---
 
-## 🎮 Current Quests
+### About
 
-- 🧩 Build scalable systems
-- 🚀 Ship reliable products
-- ⚡ Improve performance & Core Web Vitals
-- 🔐 Keep systems secure
-- 🗄️ Design better data layers
-- ☁️ Automate deployments
-- 🧠 Learn something new every day
-- 🤝 Help other developers level up
+I build scalable, reliable, and user-focused software — from responsive interfaces to backend systems and cloud infrastructure.
+
+I enjoy turning complex problems into simple, maintainable solutions.
 
 ---
 
-## 🏆 Achievements Unlocked
+### Tech
 
 ```text
-[✓] Responsive UI
-[✓] REST APIs
-[✓] Microservices
-[✓] Authentication & Authorization
-[✓] SQL + NoSQL
-[✓] CI/CD Pipelines
-[✓] Cloud Deployments
-[✓] Monitoring & Debugging
-[✓] Code Reviews
-[✓] Technical Documentation
-[✓] Team Collaboration
-[✓] Mentoring
+Languages    TypeScript · Go · Python
+Frontend     React · Angular · Vue · HTML · CSS
+Backend      Node.js · REST APIs · Microservices
+Databases    PostgreSQL · MySQL · MongoDB · Redis
+Cloud        AWS · Azure · GCP
+DevOps       CI/CD · Deployment · Monitoring
+Engineering  System Design · Security · Code Reviews
 ```
 
 ---
 
-## 🧪 Engineering Philosophy
+### What I Build
 
-> **Build simple. Ship often. Measure everything. Improve continuously.**
-
-I care about code that's **maintainable, observable, secure, and actually useful**.
+* Scalable web applications
+* RESTful APIs & microservices
+* Responsive, performant interfaces
+* Secure authentication & authorization systems
+* Cloud-native deployments
+* Reliable data & caching layers
 
 ---
 
-## 📊 GitHub Stats
+### Currently
 
 ```text
-┌─────────────────────────────────┐
-│  commits > excuses              │
-│  bugs    > features              │
-│  coffee  > sleep                 │
-│  learning > comfort              │
-└─────────────────────────────────┘
+BUILD   →   SHIP   →   LEARN   →   REPEAT
 ```
 
-### `> status`
-
-**🟢 ONLINE** — currently building, learning & experimenting.
+Always learning. Always building.
 
 ---
 
-## 🤝 Party Up
-
-If you're building something interesting, solving a hard engineering problem, or just want to talk tech:
-
-**Let's connect → build something cool.**
+<p align="center">
+  <sub>Made with curiosity & too much coffee.</sub>
+</p>
