@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/naruto.gif" width="180" alt="Naruto smiling" />
+  <img src="./assets/naruto.gif" width="250" alt="Naruto smiling" />
 </p>
 
 <h1 align="center">Naman Kumar</h1>
