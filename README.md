@@ -1,4 +1,17 @@
-# 👾 Naman Kumar
+<p align="center">
+  <img
+    src="https://media.tenor.com/XXXXXXXXXXX/AAAA.gif"
+    width="250"
+    alt="Naruto smiling"
+  />
+</p>
+
+<h1 align="center">Naman Kumar</h1>
+
+<p align="center">
+  <code>CS Engineer</code> · <code>Full-Stack Developer</code> · <code>Builder</code>
+</p>
+#Naman Kumar
 
 ### `CS Engineer` · `Full-Stack Developer` · `Builder`
 
