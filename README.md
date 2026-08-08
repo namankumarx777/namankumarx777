@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/">GitHub</a>
+  <a href="https://x.com/namankumar07">GitHub</a>
   ·
-  <a href="https://www.linkedin.com/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/namankumar07">LinkedIn</a>
   ·
-  <a href="mailto:your@email.com">Email</a>
+  <a href="mailto:namankumar21013@gmail.com">Email</a>
 </p>
 
 ---
